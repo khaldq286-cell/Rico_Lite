@@ -11,7 +11,7 @@
     "node": ">=22"
   },
   "dependencies": {
-    "rico-lite": "github:khaldq286-cell/rico-lite#v0.6.1"
+    "rico-lite": "github:khaldq286-cell/rico-lite"
   },
   "license": "MIT"
 }
