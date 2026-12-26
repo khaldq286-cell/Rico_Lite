@@ -3,10 +3,18 @@
   "version": "0.1.0",
   "description": "مكتبة بسيطة لبناء بوتات واتساب: أوامر، plugins، وأزرار اختيارية",
   "type": "module",
-  "main": "src/index.js",
-  "exports": { ".": "./src/index.js" },
-  "files": ["src", "README.md"],
-  "engines": { "node": ">=22" },
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js"
+  },
+  "files": [
+    "index.js",
+    "README.md",
+    "package.json"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
   "dependencies": {
     "@whiskeysockets/baileys": "^6.7.0",
     "pino": "^9.0.0"
