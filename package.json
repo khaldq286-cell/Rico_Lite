@@ -1,23 +1,17 @@
 {
-  "name": "rico-lite",
-  "version": "0.1.0",
-  "description": "مكتبة بسيطة لبناء بوتات واتساب: أوامر، plugins، وأزرار اختيارية",
+  "name": "rico-bot",
+  "version": "1.0.0",
+  "description": "RICO BOT مبني على مكتبة rico-lite",
   "type": "module",
   "main": "index.js",
-  "exports": {
-    ".": "./index.js"
+  "scripts": {
+    "start": "node index.js"
   },
-  "files": [
-    "index.js",
-    "README.md",
-    "package.json"
-  ],
   "engines": {
     "node": ">=22"
   },
   "dependencies": {
-    "@whiskeysockets/baileys": "^6.7.0",
-    "pino": "^9.0.0"
+    "rico-lite": "github:khaldq286-cell/rico-lite#v0.6.1"
   },
   "license": "MIT"
 }
