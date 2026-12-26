@@ -6,10 +6,7 @@
   "main": "src/index.js",
   "exports": { ".": "./src/index.js" },
   "files": ["src", "README.md"],
-  "scripts": {
-    "example": "node example/bot.js"
-  },
-  "engines": { "node": ">=18" },
+  "engines": { "node": ">=22" },
   "dependencies": {
     "@whiskeysockets/baileys": "^6.7.0",
     "pino": "^9.0.0"
